@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/* TechBrig palette (techbrig.co --tb-* tokens). Light is the site's light
+   variant; dark is the site itself. "System" follows the OS; an explicit
+   choice sets data-theme on <html>. */
+:root {
+  --canvas: #fbfaf7;
+  --surface: #ffffff;
+  --surface-hover: #f3f1ec;
+  --ink: #17151f;
+  --muted: #4a4759;
+  --dim: #7a768c;
+  --border: rgba(20, 18, 30, 0.12);
+  --border-soft: rgba(20, 18, 30, 0.07);
+  --primary: #4b3fd6;
+  --primary-btn: #4b3fd6;
+  --primary-btn-hover: #5b4ee6;
+  --primary-soft: rgba(75, 63, 214, 0.1);
+  --success: #1f8a5a;
+  --success-soft: rgba(31, 138, 90, 0.1);
+  --warning: #a36a10;
+  --warning-soft: rgba(217, 164, 65, 0.16);
+  --destructive: #c93636;
+  --destructive-soft: rgba(201, 54, 54, 0.1);
+  --overlay: rgba(23, 21, 31, 0.35);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --canvas: #0d0c14;
+    --surface: #14131e;
+    --surface-hover: #191826;
+    --ink: #f2f0fa;
+    --muted: #a5a1b8;
+    --dim: #8a86a0;
+    --border: rgba(255, 255, 255, 0.09);
+    --border-soft: rgba(255, 255, 255, 0.06);
+    --primary: #a79bff;
+    --primary-btn: #5b4ee6;
+    --primary-btn-hover: #6e62f2;
+    --primary-soft: rgba(139, 127, 240, 0.14);
+    --success: #5fcf98;
+    --success-soft: rgba(95, 207, 152, 0.12);
+    --warning: #d9a441;
+    --warning-soft: rgba(217, 164, 65, 0.14);
+    --destructive: #f07a7a;
+    --destructive-soft: rgba(240, 122, 122, 0.12);
+    --overlay: rgba(0, 0, 0, 0.55);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --canvas: #0d0c14;
+  --surface: #14131e;
+  --surface-hover: #191826;
+  --ink: #f2f0fa;
+  --muted: #a5a1b8;
+  --dim: #8a86a0;
+  --border: rgba(255, 255, 255, 0.09);
+  --border-soft: rgba(255, 255, 255, 0.06);
+  --primary: #a79bff;
+  --primary-btn: #5b4ee6;
+  --primary-btn-hover: #6e62f2;
+  --primary-soft: rgba(139, 127, 240, 0.14);
+  --success: #5fcf98;
+  --success-soft: rgba(95, 207, 152, 0.12);
+  --warning: #d9a441;
+  --warning-soft: rgba(217, 164, 65, 0.14);
+  --destructive: #f07a7a;
+  --destructive-soft: rgba(240, 122, 122, 0.12);
+  --overlay: rgba(0, 0, 0, 0.55);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-dim: var(--dim);
+  --color-border: var(--border);
+  --color-border-soft: var(--border-soft);
+  --color-primary: var(--primary);
+  --color-primary-btn: var(--primary-btn);
+  --color-primary-btn-hover: var(--primary-btn-hover);
+  --color-primary-soft: var(--primary-soft);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-destructive: var(--destructive);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-overlay: var(--overlay);
+  --font-sans: var(--font-instrument-sans), "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), "Instrument Serif", Georgia, serif;
+}
+
+body {
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  -webkit-font-smoothing: antialiased;
+}
+
+select option {
+  background: var(--surface);
+  color: var(--ink);
+}
